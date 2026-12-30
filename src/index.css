@@ -16,6 +16,7 @@
   --accent: #5b82ff;
   --accent-2: #9a6bff;
   --accent-3: #4fd8ff;
+  --warn: #f4b860;
   --glow: rgba(91, 130, 255, 0.35);
   --grid: rgba(255, 255, 255, 0.045);
   --shadow: 0 30px 80px -30px rgba(0, 0, 0, 0.8);
@@ -35,6 +36,7 @@
   --accent: #3b63f0;
   --accent-2: #7b4cf0;
   --accent-3: #0aa5d6;
+  --warn: #b7700f;
   --glow: rgba(59, 99, 240, 0.22);
   --grid: rgba(12, 16, 28, 0.05);
   --shadow: 0 30px 70px -35px rgba(20, 30, 60, 0.28);
@@ -53,6 +55,7 @@
   --color-accent: var(--accent);
   --color-accent-2: var(--accent-2);
   --color-accent-3: var(--accent-3);
+  --color-warn: var(--warn);
   --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-display: "Manrope", "Inter", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;

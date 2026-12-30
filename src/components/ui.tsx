@@ -155,7 +155,13 @@ export function Chip({ children, className }: { children: ReactNode; className?:
   );
 }
 
-export function ConceptBadge({ className }: { className?: string }) {
+export function ConceptBadge({
+  className,
+  label = "Product Concept",
+}: {
+  className?: string;
+  label?: string;
+}) {
   return (
     <span
       className={cx(
@@ -164,7 +170,7 @@ export function ConceptBadge({ className }: { className?: string }) {
       )}
     >
       <span className="size-1.5 rounded-full bg-accent" aria-hidden />
-      Product Concept
+      {label}
     </span>
   );
 }

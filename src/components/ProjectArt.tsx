@@ -1,4 +1,12 @@
 import type { Project } from "../content";
+import { cx } from "./ui";
+import { ZiaCover } from "./case/ZiaVisuals";
+
+/** Project cover: original prototype screens for Zia, conceptual artwork otherwise. */
+export function ProjectCover({ slug, className }: { slug: Project["slug"]; className?: string }) {
+  if (slug === "zia") return <ZiaCover className={cx("h-full w-full", className)} />;
+  return <ProjectArt slug={slug} className={cx("h-full w-full max-w-[460px] p-6", className)} />;
+}
 
 /** Decorative, illustrative artwork for each project concept (no real data). */
 export function ProjectArt({ slug, className }: { slug: Project["slug"]; className?: string }) {
